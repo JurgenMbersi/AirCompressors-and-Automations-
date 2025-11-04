@@ -1,0 +1,95 @@
+/* Στυλ γενικό για όλη τη σελίδα */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(90deg, rgb(210, 181, 18) 0%, rgba(79, 75, 51, 1) 100%);
+}
+
+/* Επικεφαλίδα */
+header {
+  background-color: #ffcc00;
+  color: #723b3b;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Μενού πλοήγησης */
+nav {
+  background-color: #333;
+  overflow: hidden;
+}
+
+/* Σύνδεσμοι μενού */
+nav a {
+  float: left;
+  display: block;
+  color: rgb(185, 177, 40);
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+/* Εφέ όταν περνάς το ποντίκι */
+nav a:hover {
+  background-color: #ffcc00;
+  color: black;
+}
+
+/* Κύριο περιεχόμενο */
+section {
+  padding: 0px;
+  background-color: #ffcc00;
+  color: #723b3b;
+  margin: 0px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  font-size: small;
+
+}
+.compressor-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+}
+
+.compressor-card {
+    border: 1px solid #761515;
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+    width: 200px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.compressor-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.compressor-card h3 {
+    margin: 10px 0;
+    color: #333;
+}
+
+nav {
+    background-color: #333;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: rgb(185, 177, 40);
+}
+
+.main-header {
+    text-align: center;
+    padding: 20px;
+    background-color: #ffcc00;
+}
